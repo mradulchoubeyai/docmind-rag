@@ -12,3 +12,4 @@ unstructured
 youtube-transcript-api
 beautifulsoup4
 requests
+docx2txt
